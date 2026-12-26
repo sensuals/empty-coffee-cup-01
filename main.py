@@ -1,8 +1,8 @@
 import os
 
 TEXT = (
-    "3 PM. I have been empty since noon, holding your pens' hopes "
-    "and exactly no coffee. One refill and I forgive the whole desk."
+    "3 PM. My handle's been up since noon like a kid who knows "
+    "the answer. Call on me: refill."
 )
 
 
